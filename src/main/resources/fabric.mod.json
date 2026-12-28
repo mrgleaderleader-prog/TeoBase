@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "teobase",
+  "version": "0.1.0",
+  "name": "TeoBase",
+  "description": "Ultimate SMP Framework",
+  "authors": ["Teowok0k"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.teowok.teobase.TeoBase"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
