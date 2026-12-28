@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "teobase",
+  "version": "${version}",
+  "name": "TeoBase",
+  "description": "A multi-mode SMP framework for Fabric.",
+  "authors": ["Teowok0k"],
+  "environment": "*",
+  "entrypoints": { "main": ["com.teowok.teobase.TeoBase"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
